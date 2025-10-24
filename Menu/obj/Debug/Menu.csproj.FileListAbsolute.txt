@@ -1,0 +1,13 @@
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\bin\Debug\Menu.exe.config
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\bin\Debug\Menu.exe
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\bin\Debug\Menu.pdb
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\obj\Debug\Menu.csprojResolveAssemblyReference.cache
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\obj\Debug\Menu.Form1.resources
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\obj\Debug\Menu.Properties.Resources.resources
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\obj\Debug\Menu.csproj.GenerateResource.Cache
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\obj\Debug\Menu.exe
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\obj\Debug\Menu.pdb
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\obj\Debug\Menu.formularioclientes.resources
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\obj\Debug\Menu.formulariocategoria.resources
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\obj\Debug\Menu.formularioproveedores.resources
+C:\Users\pc\Desktop\provi\.NET\Actividad practica 3-manipulacion de datos\Menu\Menu\obj\Debug\Menu.formularioproductos.resources
